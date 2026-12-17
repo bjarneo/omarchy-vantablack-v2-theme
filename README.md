@@ -2,7 +2,7 @@
 
 This dark theme pairs the Vantablack palette with four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Mare, Monolith, Raven, Obsidian](screenshots/gallery.webp)](screenshots/intros.mp4)
+[![Mare, Monolith, Raven, Dot Hands](screenshots/gallery.webp)](screenshots/intros.mp4)
 
 [Watch the four intros together](screenshots/intros.mp4)
 
@@ -25,7 +25,9 @@ To enable the intros, run `omarchy theme bg intro enable`. Hyprland animations m
 | [Mare](backgrounds/1-mare.webp) | A thin silver crescent moon in a black sky. | [Play](backgrounds/intros/1-mare.mp4) |
 | [Monolith](backgrounds/2-monolith.webp) | A narrow shaft of daylight on a concrete wall. | [Play](backgrounds/intros/2-monolith.mp4) |
 | [Raven](backgrounds/3-raven.webp) | Silver light traces the feathers of a black raven. | [Play](backgrounds/intros/3-raven.mp4) |
-| [Obsidian](backgrounds/4-obsidian.webp) | A black wave crests in a spray of moonlit droplets. | [Play](backgrounds/intros/4-obsidian.mp4) |
+| [Dot Hands](backgrounds/4-dot-hands.webp) | White dots form two hands against a black background. | [Play](backgrounds/intros/4-dot-hands.mp4) |
+
+Dot Hands adapts the original Vantablack wallpaper and particle intro from Omarchy.
 
 Each WebP image measures 6144 × 3456 pixels. Each H.264 intro runs for 5.25 seconds at 3840 × 2160 and 24 frames per second.
 
